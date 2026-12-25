@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Steady heat conduction through layers"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "Lim"
+        given-names: "S. T."
+    title: "On-chip Optical Power Limiter for Quantum Communication"
+    journal: "Advanced Quantum Technologies"
+    start: "2300119"
+    year: 2024
+    doi: "10.1002/qute.202300119"
